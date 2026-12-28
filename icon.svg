@@ -1,0 +1,49 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="512" height="512" viewBox="0 0 512 512">
+
+ <rect width="512" height="512" rx="100" fill="#ffffff"/>
+ <rect x="12" y="12" width="488" height="488"
+       rx="85" fill="none" stroke="#078b28" stroke-width="12"/>
+
+ <!-- Sunrise -->
+ <path d="M125 190 Q256 35 387 190"
+       fill="none" stroke="#ffc400" stroke-width="18"/>
+
+ <!-- People -->
+ <g fill="#0645a5">
+   <circle cx="256" cy="155" r="32"/>
+   <circle cx="175" cy="175" r="24"/>
+   <circle cx="337" cy="175" r="24"/>
+   <path d="M205 245 Q205 190 256 190 Q307 190 307 245Z"/>
+   <path d="M135 250 Q135 210 175 210 Q205 210 210 250Z"/>
+   <path d="M302 250 Q307 210 337 210 Q377 210 377 250Z"/>
+ </g>
+
+ <path d="M90 270 Q256 225 422 270"
+       fill="#078b28"/>
+
+ <!-- Name -->
+ <text x="256" y="335" text-anchor="middle"
+       font-family="Arial" font-size="65"
+       font-weight="bold" fill="#0645a5">
+   UBUMWE
+ </text>
+
+ <rect x="90" y="350" width="332" height="65"
+       rx="18" fill="#078b28"/>
+
+ <text x="256" y="399" text-anchor="middle"
+       font-family="Arial" font-size="48"
+       font-weight="bold" fill="white">
+   FINANCE
+ </text>
+
+ <!-- Growth arrow -->
+ <path d="M120 450 L210 425 L280 440 L390 420"
+       fill="none" stroke="#078b28" stroke-width="12"
+       stroke-linecap="round"/>
+ <path d="M370 400 L405 418 L375 440"
+       fill="none" stroke="#078b28" stroke-width="12"/>
+
+</svg>
